@@ -38,7 +38,7 @@ const ContractGuideCTA: React.FC = () => {
               className="font-playfair font-semibold italic leading-tight mb-5"
               style={{
                 fontSize: 'clamp(1.5rem, 2.8vw, 2rem)',
-                color: 'var(--color-paper)',
+                color: 'var(--color-pearl)',
               }}
             >
               The Business Contract
@@ -48,7 +48,7 @@ const ContractGuideCTA: React.FC = () => {
             <div className="emerald-rule mb-6" />
             <p
               className="font-inter leading-relaxed mb-8"
-              style={{ fontSize: '0.9375rem', color: 'rgba(253,252,249,0.65)' }}
+              style={{ fontSize: '0.9375rem', color: 'var(--color-slate)' }}
             >
               What our attorneys check in every business contract before a client signs.
               Key provisions ranked by risk severity, with the most commonly
@@ -72,7 +72,7 @@ const ContractGuideCTA: React.FC = () => {
                   </div>
                   <p
                     className="font-inter text-sm"
-                    style={{ color: 'rgba(253,252,249,0.75)' }}
+                    style={{ color: 'var(--color-pearl)' }}
                   >
                     {row.item}
                   </p>
@@ -80,7 +80,7 @@ const ContractGuideCTA: React.FC = () => {
               ))}
               <p
                 className="font-inter text-xs mt-3"
-                style={{ color: 'rgba(100, 116, 139, 0.45)', paddingLeft: '1.65rem' }}
+                style={{ color: 'var(--color-sage)', paddingLeft: '1.65rem' }}
               >
                 + 42 more items in the full checklist
               </p>
@@ -109,7 +109,7 @@ const ContractGuideCTA: React.FC = () => {
                 </h4>
                 <p
                   className="font-inter text-sm"
-                  style={{ color: 'rgba(253,252,249,0.55)' }}
+                  style={{ color: 'var(--color-slate)' }}
                 >
                   The checklist is on its way. Most attorneys charge $400/hr
                   for this review. It's yours free.
@@ -119,13 +119,13 @@ const ContractGuideCTA: React.FC = () => {
               <>
                 <h4
                   className="font-playfair font-semibold italic mb-2"
-                  style={{ fontSize: '1.25rem', color: 'var(--color-paper)' }}
+                  style={{ fontSize: '1.25rem', color: 'var(--color-pearl)' }}
                 >
                   Download the Checklist
                 </h4>
                 <p
                   className="font-inter text-sm mb-8"
-                  style={{ color: 'rgba(253,252,249,0.5)' }}
+                  style={{ color: 'var(--color-sage)' }}
                 >
                   No spam. One email with the PDF. That's it.
                 </p>
@@ -134,7 +134,7 @@ const ContractGuideCTA: React.FC = () => {
                   <div>
                     <label
                       className="font-inter block text-2xs font-semibold tracking-editorial uppercase mb-2"
-                      style={{ color: 'rgba(100, 116, 139, 0.7)' }}
+                      style={{ color: 'var(--color-sage)' }}
                     >
                       First Name
                     </label>
@@ -155,7 +155,7 @@ const ContractGuideCTA: React.FC = () => {
                   <div>
                     <label
                       className="font-inter block text-2xs font-semibold tracking-editorial uppercase mb-2"
-                      style={{ color: 'rgba(100, 116, 139, 0.7)' }}
+                      style={{ color: 'var(--color-sage)' }}
                     >
                       Email Address
                     </label>
@@ -181,7 +181,7 @@ const ContractGuideCTA: React.FC = () => {
                   </button>
                   <p
                     className="footnote text-center mt-3"
-                    style={{ color: 'rgba(100, 116, 139, 0.35)' }}
+                    style={{ color: 'var(--color-navy-muted)', lineHeight: '1.6' }}
                   >
                     By submitting, you agree to our Privacy Policy. No
                     attorney-client relationship is formed by downloading
